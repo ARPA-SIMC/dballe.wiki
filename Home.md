@@ -7,18 +7,18 @@ binary form on public Sylabs repository.
 
 1. As a system administrator, install the `singularity` or the `apptainer` software package.
 
-2. As a regular user download the `bufr2netcdf_r8` container (or a different one) at the [specific
+2. As a regular user download the `simc_tools_r8` container at the [specific
 address](https://cloud.sylabs.io/library/dcesari/default/simctools) either interactively or
 using the `singularity` tool directly:
 
 ```
-singularity pull library://dcesari/default/simctools:bufr2netcdf_r8
+singularity pull library://dcesari/default/simctools:simc_tools_r8
 ```
 
 3. Run the software tools through the `singularity exec` command:
 
 ```
-singularity exec ./bufr2netcdf_r8.sif bufr2netcdf -h
+singularity exec ./simc_tools_r8.sif bufr2netcdf -h
 ```
 
 A frequently needed singularity argument is the `-B <directory>`
@@ -30,10 +30,10 @@ You can also open a shell in the container and explore it
 interactively with the command:
 
 ```
-singularity shell ./bufr2netcdf_r8.sif
+singularity shell ./simc_tools_r8.sif
 ```
 
-For a more complete documentation see [this page in the nwprun package](https://github.com/ARPA-SIMC/nwprun/blob/master/README_container.md).
+For a more complete documentation, including the recipes for building the containers and a more detailed description of the individual containers available, see [this page in the nwprun package](https://github.com/ARPA-SIMC/nwprun/blob/master/README_container.md).
 
 
 
